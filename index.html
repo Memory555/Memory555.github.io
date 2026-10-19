@@ -157,6 +157,25 @@ body{font-family:var(--sans);background:linear-gradient(160deg,#edf1ff 0%,#f9f7f
   font-size:0.83rem;font-weight:500;color:#664d03;
   margin-top:1rem;
 }
+.resume-download-btn{
+  display:inline-flex;align-items:center;gap:0.5rem;
+  padding:0.6rem 1.2rem;
+  background:linear-gradient(135deg,#dbeafe 0%,#ede9fe 100%);
+  border:1px solid rgba(124,58,237,0.2);
+  border-radius:6px;
+  font-size:0.88rem;font-weight:500;
+  color:var(--ink2);
+  text-decoration:none;
+  transition:all 0.2s;
+  box-shadow:0 2px 8px rgba(37,99,168,0.08);
+}
+.resume-download-btn:hover{
+  background:linear-gradient(135deg,#bfdbfe 0%,#ddd6fe 100%);
+  border-color:#7c3aed;
+  color:#5b21b6;
+  box-shadow:0 4px 12px rgba(124,58,237,0.15);
+  transform:translateY(-2px);
+}
 
 /* NEWS */
 .news-list{display:flex;flex-direction:column;gap:0}
@@ -282,10 +301,10 @@ body{font-family:var(--sans);background:linear-gradient(160deg,#edf1ff 0%,#f9f7f
   <a href="#about" class="active">Homepage</a>
   <a href="#about">About Me</a>
   <a href="#news">News</a>
-  <a href="#publications">Publications</a>
-  <a href="#projects">Projects</a>
   <a href="#educations">Educations</a>
   <a href="#internships">Internships</a>
+  <a href="#publications">Publications</a>
+  <a href="#projects">Projects</a>
   <a href="#honors">Honors and Awards</a>
 </nav>
 
@@ -329,8 +348,18 @@ body{font-family:var(--sans);background:linear-gradient(160deg,#edf1ff 0%,#f9f7f
       </p>
       <br>
       <p class="about-text">
-        I have industry experience at <strong>ASML Lithography Equipment Technology</strong>, where I built an LLM-powered intelligent assistant for semiconductor defect detection using multi-agent collaboration and dual-channel RAG (vector + graph retrieval). I enjoy bridging the gap between research and engineering, with hands-on experience across <strong>LangChain, RAG, Knowledge Graphs, and Multi-agent</strong>.
+        I have industry experience at <strong>Intellifusion</strong> (AI Agent intern) and <strong>ASML Lithography Equipment Technology</strong>, where I built AI Agent systems for chip verification and semiconductor defect detection using multi-agent collaboration, RAG, and knowledge graphs. I enjoy bridging the gap between research and engineering, with hands-on experience across <strong>LangChain, RAG, Knowledge Graphs, and Multi-agent</strong>.
       </p>
+      <div style="margin-top:1.5rem;display:flex;gap:1rem;flex-wrap:wrap;">
+        <a href="Agent算法简历.pdf" download class="resume-download-btn">
+          <span style="font-size:1.1rem;">📄</span>
+          <span>Agent算法简历.pdf</span>
+        </a>
+        <a href="AI应用开发简历.pdf" download class="resume-download-btn">
+          <span style="font-size:1.1rem;">📄</span>
+          <span>AI应用开发简历.pdf</span>
+        </a>
+      </div>
     </section>
 
     <!-- NEWS -->
@@ -338,16 +367,24 @@ body{font-family:var(--sans);background:linear-gradient(160deg,#edf1ff 0%,#f9f7f
       <h2 class="section-heading"><span class="emoji">🔥</span> News</h2>
       <div class="news-list">
         <div class="news-item">
+          <span class="news-date">2026.10</span>
+          <p class="news-body">✅ Completed the AI Agent Development internship at <strong>Intellifusion</strong>. Built chip verification AI Agent platform with multi-agent orchestration and domain memory system.</p>
+        </div>
+        <div class="news-item">
+          <span class="news-date">2026.07</span>
+          <p class="news-body">💻 Joined <strong>Intellifusion Co., Ltd.</strong> as an AI Agent Development Intern.</p>
+        </div>
+        <div class="news-item">
           <span class="news-date">2026.06</span>
           <p class="news-body">🌿 Launched <strong><a href="https://qichi.vercel.app/" target="_blank">Qichi (栖迟)</a></strong>, an AI emotional companion app for people in the job-hunting period — built with Next.js 15, client-side LLM, and dual deployment via Vercel + Capacitor APK. <a href="https://github.com/Memory555/qichi" target="_blank">[GitHub]</a></p>
         </div>
         <div class="news-item">
-          <span class="news-date">2026.04</span>
-          <p class="news-body">✅ Completed the AI Product internship at <strong>Aurora Matrix Technology</strong>. Delivered 21 standardized Skills + 11 Schemas, built a hybrid-retrieval AI customer-service system, and led AI efficiency training for 30+ non-technical staff (≈40% repetitive-work reduction).</p>
+          <span class="news-date">2026.05</span>
+          <p class="news-body">✅ Completed the AI Agent Application internship at <strong>Aurora Matrix Technology</strong>. Delivered 21 standardized Skills + 11 Schemas, built a hybrid-retrieval AI customer-service system, and led AI efficiency training for 30+ non-technical staff (≈40% repetitive-work reduction).</p>
         </div>
         <div class="news-item">
           <span class="news-date">2026.03</span>
-          <p class="news-body">💻 Started a new internship at <strong>Aurora Matrix Technology</strong> as AI Intern, working on product R&amp;D.</p>
+          <p class="news-body">💻 Started a new internship at <strong>Aurora Matrix Technology</strong> as AI Agent Application Developer, working on product R&amp;D.</p>
         </div>
         <div class="news-item">
           <span class="news-date">2026.02</span>
@@ -364,6 +401,81 @@ body{font-family:var(--sans);background:linear-gradient(160deg,#edf1ff 0%,#f9f7f
         <div class="news-item">
           <span class="news-date">2024.09</span>
           <p class="news-body">🎓 Started my M.S. program in Computer Science and Technology at <strong>Shenzhen University</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATIONS -->
+    <section class="section" id="educations">
+      <h2 class="section-heading"><span class="emoji">📖</span> Educations</h2>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="tl-period">2024.09 –<br>2027.07 (expected)</span>
+          <div>
+            <p class="tl-title">M.S. in Computer Science and Technology</p>
+            <p class="tl-org">Shenzhen University, Shenzhen</p>
+            <p class="tl-desc">Research focus: Dynamic knowledge graph construction based on multimodal LLMs and graph chain-of-thought reasoning for complex agentic tasks.</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-period">2020.09 –<br>2024.07</span>
+          <div>
+            <p class="tl-title">B.S. in Artificial Intelligence</p>
+            <p class="tl-org">Shaanxi Normal University, Xi'an</p>
+            <p class="tl-desc">Core coursework in deep learning, algorithm design, data analysis, and AI applications.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERNSHIPS -->
+    <section class="section" id="internships">
+      <h2 class="section-heading"><span class="emoji">💻</span> Internships</h2>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="tl-period">2026.07 –<br>2026.10</span>
+          <div>
+            <p class="tl-title">AI Agent Developer Intern</p>
+            <p class="tl-org">Intellifusion Co., Ltd.</p>
+            <div class="tl-desc">
+              <p>Built an AI Agent platform for chip verification covering test case review, code generation, compilation, result judgment, and failure attribution. Tech stack: Python, LangChain, Plan-and-Execute, RAG, Redis, Knowledge Graph, Multi-Agent.</p>
+              <ul>
+                <li>Redesigned code generation agent with dependency-driven modular execution, reducing batch timeout rate by 80% and improving test case usability from 0.4 to 0.8+</li>
+                <li>Designed two-stage defect diagnosis multi-agent orchestration (classification agent → waveform capture agent) with unified evidence context</li>
+                <li>Built team-level Agent Memory Hub based on TencentDB, achieving 80%+ Recall@5 for knowledge retrieval</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-period">2026.03 –<br>2026.05</span>
+          <div>
+            <p class="tl-title">AI Agent Application Developer</p>
+            <p class="tl-org">Aurora Matrix Technology Co., Ltd.</p>
+            <div class="tl-desc"><ul>
+              <li>Optimized AI customer service agent with intent routing, hybrid retrieval (BM25 + vector + RRF reranking), and confidence gating, reducing manual ticket volume by ~35%</li>
+              <li>Built AI-native R&amp;D automation platform with MCP/Skill standardized tool system and dependency-based change impact analysis, cutting average delivery cycle by ~50%</li>
+              <li>Designed product R&amp;D automation solutions with 21 standardized Skills and 11 Schemas</li>
+              <li>Led AI Interview Officer development using LLM dual-model strategy with Alibaba Cloud TTS/ASR</li>
+              <li>Conducted AI efficiency training for 30+ non-technical staff, reducing repetitive work by 40%</li>
+            </ul></div>
+          </div>
+        </div>
+        <div class="tl-item">
+          <span class="tl-period">2025.10 –<br>2026.02</span>
+          <div>
+            <p class="tl-title">LLM Development Intern</p>
+            <p class="tl-org">ASML Lithography Equipment Technology Co., Ltd.</p>
+            <div class="tl-desc">
+              <p>Built an intelligent assistant for semiconductor lithography defect detection using multi-agent collaboration and dual-channel RAG architecture. Tech stack: Python, PyTorch, LangChain, Knowledge Graphs, RAG, Multi-Agent.</p>
+              <ul>
+                <li>Structured semiconductor knowledge graph with 3,000+ nodes and 10,000+ relationships</li>
+                <li>Implemented dual-channel retrieval (vector + graph) with 80%+ hit rate at millisecond response time</li>
+                <li>Developed multi-agent collaboration pipeline with 92% XML generation usability</li>
+                <li>Optimized LLM configuration reducing token consumption by 40% and latency by 50%</li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -645,65 +757,6 @@ body{font-family:var(--sans);background:linear-gradient(160deg,#edf1ff 0%,#f9f7f
           </div>
         </div>
 
-      </div>
-    </section>
-
-    <!-- EDUCATIONS -->
-    <section class="section" id="educations">
-      <h2 class="section-heading"><span class="emoji">📖</span> Educations</h2>
-      <div class="timeline">
-        <div class="tl-item">
-          <span class="tl-period">2024.09 –<br>2027.07 (expected)</span>
-          <div>
-            <p class="tl-title">M.S. in Computer Science and Technology</p>
-            <p class="tl-org">Shenzhen University, Shenzhen</p>
-            <p class="tl-desc">Research focus: Dynamic knowledge graph construction based on multimodal LLMs and graph chain-of-thought reasoning for complex agentic tasks.</p>
-          </div>
-        </div>
-        <div class="tl-item">
-          <span class="tl-period">2020.09 –<br>2024.07</span>
-          <div>
-            <p class="tl-title">B.S. in Artificial Intelligence</p>
-            <p class="tl-org">Shaanxi Normal University, Xi'an</p>
-            <p class="tl-desc">Core coursework in deep learning, algorithm design, data analysis, and AI applications.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- INTERNSHIPS -->
-    <section class="section" id="internships">
-      <h2 class="section-heading"><span class="emoji">💻</span> Internships</h2>
-      <div class="timeline">
-        <div class="tl-item">
-          <span class="tl-period">2026.03 –<br>Present</span>
-          <div>
-            <p class="tl-title">AI Intern</p>
-            <p class="tl-org">Aurora Matrix Technology Co., Ltd.</p>
-            <div class="tl-desc"><ul>
-              <li>Designed product R&amp;D automation solutions with 21 standardized Skills and 11 Schemas</li>
-              <li>Participated in AI customer service system development with hybrid retrieval strategy</li>
-              <li>Led AI Interview Officer development using LLM dual-model strategy with Alibaba Cloud TTS/ASR</li>
-              <li>Conducted AI efficiency training for 30+ non-technical staff, reducing repetitive work by 40%</li>
-            </ul></div>
-          </div>
-        </div>
-        <div class="tl-item">
-          <span class="tl-period">2025.10 –<br>2026.02</span>
-          <div>
-            <p class="tl-title">LLM Development Intern</p>
-            <p class="tl-org">ASML Lithography Equipment Technology Co., Ltd.</p>
-            <div class="tl-desc">
-              <p>Built an intelligent assistant for semiconductor lithography defect detection using multi-agent collaboration and dual-channel RAG architecture. Tech stack: Python, PyTorch, LangChain, Knowledge Graphs, RAG, Multi-Agent.</p>
-              <ul>
-                <li>Structured semiconductor knowledge graph with 3,000+ nodes and 10,000+ relationships</li>
-                <li>Implemented dual-channel retrieval (vector + graph) with 80%+ hit rate at millisecond response time</li>
-                <li>Developed multi-agent collaboration pipeline with 92% XML generation usability</li>
-                <li>Optimized LLM configuration reducing token consumption by 40% and latency by 50%</li>
-              </ul>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
 
